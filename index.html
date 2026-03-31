@@ -1,0 +1,268 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"> 
+<title>Amaplex hotel</title>    
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif:wght@400;700&amp;family=Manrope:wght@300;400;500;600;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+            display: inline-block;
+            line-height: 1;
+            text-transform: none;
+            letter-spacing: normal;
+            word-wrap: normal;
+            white-space: nowrap;
+            direction: ltr;
+        }
+        .glass-effect {
+            backdrop-filter: blur(20px);
+            -webkit-backdrop-filter: blur(20px);
+        }
+        .no-scrollbar::-webkit-scrollbar {
+            display: none;
+        }
+    </style>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "outline-variant": "#45464d",
+              "primary": "#bec6e0",
+              "background": "#131313",
+              "surface-container": "#201f1f",
+              "on-tertiary-fixed-variant": "#574500",
+              "primary-fixed": "#dae2fd",
+              "error": "#ffb4ab",
+              "surface-tint": "#bec6e0",
+              "tertiary-container": "#cba72f",
+              "secondary": "#bcc7de",
+              "inverse-primary": "#565e74",
+              "on-tertiary-fixed": "#241a00",
+              "tertiary-fixed-dim": "#e9c349",
+              "tertiary-fixed": "#ffe088",
+              "tertiary": "#e9c349",
+              "primary-container": "#0f172a",
+              "outline": "#909097",
+              "surface-variant": "#353534",
+              "inverse-surface": "#e5e2e1",
+              "surface-bright": "#393939",
+              "on-primary": "#283044",
+              "inverse-on-surface": "#313030",
+              "surface-container-highest": "#353534",
+              "on-secondary-container": "#aeb9d0",
+              "on-secondary-fixed-variant": "#3c475a",
+              "on-surface-variant": "#c6c6cd",
+              "primary-fixed-dim": "#bec6e0",
+              "secondary-fixed-dim": "#bcc7de",
+              "on-error-container": "#ffdad6",
+              "secondary-fixed": "#d8e3fb",
+              "on-secondary-fixed": "#111c2d",
+              "on-secondary": "#263143",
+              "on-background": "#e5e2e1",
+              "surface-dim": "#131313",
+              "error-container": "#93000a",
+              "surface-container-lowest": "#0e0e0e",
+              "on-surface": "#e5e2e1",
+              "on-primary-fixed-variant": "#3f465c",
+              "on-primary-container": "#798098",
+              "on-tertiary": "#3c2f00",
+              "on-error": "#690005",
+              "surface-container-low": "#1c1b1b",
+              "surface": "#131313",
+              "on-primary-fixed": "#131b2e",
+              "surface-container-high": "#2a2a2a",
+              "on-tertiary-container": "#4e3d00",
+              "secondary-container": "#3e495d"
+            },
+            fontFamily: {
+              "headline": ["Noto Serif"],
+              "body": ["Manrope"],
+              "label": ["Manrope"]
+            },
+            borderRadius: {"DEFAULT": "0.125rem", "lg": "0.25rem", "xl": "0.5rem", "full": "0.75rem"},
+          },
+        },
+      }
+    </script>
+</head>
+<body class="bg-surface-container-lowest text-on-surface font-body selection:bg-tertiary selection:text-on-tertiary">
+<!-- TopNavBar -->
+<nav class="fixed top-0 w-full z-50 bg-surface/80 dark:bg-neutral-900/80 backdrop-blur-xl shadow-2xl shadow-black/20" style="background-color: black;">
+<div class="flex justify-between items-center px-12 py-6 w-full max-w-screen-2xl mx-auto">
+<div class="text-2xl font-bold tracking-tighter text-on-surface dark:text-neutral-100 font-headline" style="color: goldenrod;">AMAPLEX</div>
+<div class="hidden md:flex items-center gap-12">
+    <a class="font-headline tracking-tight uppercase text-sm text-neutral-400 dark:text-neutral-500 hover:text-amber-300 transition-all duration-300" href="index.html">Home</a>
+<a class="font-headline tracking-tight uppercase text-sm text-neutral-400 dark:text-neutral-500 hover:text-amber-300 transition-all duration-300" href="service.html">Services</a>
+<a class="font-headline tracking-tight uppercase text-sm text-neutral-400 dark:text-neutral-500 hover:text-amber-300 transition-all duration-300" href="contact.html">Contact</a>
+<a class="font-headline tracking-tight uppercase text-sm text-neutral-400 dark:text-neutral-500 hover:text-amber-300 transition-all duration-300" href="online form.html">Online Form</a>
+</div>
+<a href="online form.html">
+    <button class="bg-tertiary text-on-tertiary px-8 py-3 rounded-md font-headline text-xs tracking-widest uppercase scale-95 active:scale-90 duration-200 transition-all" style="background-color: goldenrod;">
+        Book Now
+    </button>
+</a>
+
+</div>
+</nav>
+<!-- Hero Section -->
+<section class="relative h-screen w-full flex items-center justify-center overflow-hidden">
+<div class="absolute inset-0 z-0">
+<img alt="Luxury Hotel Lobby" class="w-full h-full object-cover" data-alt="A grand, dimly lit modern hotel lobby with blue marble floors, soaring ceilings, and warm golden architectural lighting accents." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDdoA7cuaY3s5hsL6eHQ7ACHnt4JA-dnGPcaSasbTaeeYeWzyQviQ7b72jrpE973JKaD_y6tmZgqVrKKZ-VPHcxWmqiyrInm0rk4B7K8PCUNCl2xJqvJBFR12mHtliK7a0wvfbhbBtOgcrWO-BlSIyXXTMOhmyOulJR5qY68Rv_gA8qDMOrqOxfgIS0dZOnhx0_ySiYG7aEYRTaloacwtApoP6ppvsxjzoGsidME2M0BMf5NA1twjNodjbVjdecbM1tsbLBbRzoiWBy"/>
+<div class="absolute inset-0 bg-gradient-to-b from-black/60 via-transparent to-surface-container-lowest"></div>
+</div>
+<div class="relative z-10 text-center px-6">
+<span class="block font-label text-tertiary uppercase tracking-[0.4em] mb-4 text-sm">The Pinnacle of Refinement</span>
+<h1 class="font-headline text-5xl md:text-8xl font-bold text-on-surface tracking-tighter max-w-4xl mx-auto leading-tight">
+                Your Sanctuary <br/> <span class="text-primary italic font-normal">everytime.</span>
+</h1>
+<!-- Availability Picker -->
+<div class="mt-16 glass-effect bg-surface/40 p-2 rounded-xl border border-outline-variant/20 max-w-4xl mx-auto">
+<div class="grid grid-cols-1 md:grid-cols-4 gap-2">
+<div class="p-4 text-left">
+<label class="block text-[10px] uppercase tracking-widest text-on-surface-variant mb-1">Check In</label>
+<input class="bg-transparent border-none text-on-surface placeholder:text-neutral-500 focus:ring-0 w-full font-medium" placeholder="Add Date" type="text"/>
+</div>
+<div class="p-4 text-left md:border-l border-outline-variant/30">
+<label class="block text-[10px] uppercase tracking-widest text-on-surface-variant mb-1">Check Out</label>
+<input class="bg-transparent border-none text-on-surface placeholder:text-neutral-500 focus:ring-0 w-full font-medium" placeholder="Add Date" type="text"/>
+</div>
+<div class="p-4 text-left md:border-l border-outline-variant/30">
+<label class="block text-[10px] uppercase tracking-widest text-on-surface-variant mb-1">Guests</label>
+<select class="bg-transparent border-none text-on-surface focus:ring-0 w-full font-medium appearance-none">
+<option>2 Adults, 0 Children</option>
+<option>1 Adult</option>
+<option>3 Adults</option>
+</select>
+</div>
+<button class="bg-tertiary text-on-tertiary h-full flex items-center justify-center gap-2 rounded-lg font-bold tracking-tighter transition-all hover:bg-tertiary-fixed-dim">
+<span class="material-symbols-outlined" data-icon="search">search</span>
+                        SEARCH
+                    </button>
+</div>
+</div>
+</div>
+</section>
+<!-- Welcome Section -->
+<section class="py-32 px-12 bg-surface-container-lowest">
+<div class="max-w-screen-xl mx-auto grid grid-cols-1 md:grid-cols-12 gap-20 items-center">
+<div class="md:col-span-7">
+<span class="font-label text-tertiary uppercase tracking-[0.5em] text-xs block mb-6">Our Heritage</span>
+<h2 class="font-headline text-4xl md:text-6xl text-on-surface leading-tight mb-10">Welcome to Amaplex: A Legacy of Quiet Luxury.</h2>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+<p class="text-on-surface-variant leading-relaxed font-light">
+                        Founded on the principles of architectural harmony and bespoke hospitality, Amaplex has stood as a beacon for the discerning traveler for over a century. Every stone tells a story of elegance.
+                    </p>
+<p class="text-on-surface-variant leading-relaxed font-light">
+                        We don't just provide a room; we curate an atmosphere. From our silk-lined corridors to our obsidian-finished suites, every detail is engineered for profound tranquility.
+                    </p>
+</div>
+</div>
+<div class="md:col-span-5 relative">
+<div class="aspect-[4/5] rounded-xl overflow-hidden shadow-2xl">
+<img alt="Hotel Details" class="w-full h-full object-cover" data-alt="A macro shot of a polished gold hotel key and a crisp white linen towel on a dark charcoal marble surface." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAIimnLGruFlld4k6dkCodoZ1SQaG-dqdsIArKn26xrKs9yZ30Pw1QxhE1GKZWzYsYd97bVWXbzRYKaOsZ60UpEMTl47EfTxCNQ5KlNj-i-O9THlo8WUrWItnuoQNPLITKlWyakrO0GLg0EHd8MKP3SXdEhTmZPSmGd3OU1JLWX-ewsQJyV_l2DjucE0-fCc1QOpx46BWXVp2aD9qH0-Eu-apTNxQLZqpIN4UmlUJzrl5ZuNPeb9I-1v8G7iWU5_0yIWGkp4hbPNW0w"/>
+</div>
+<div class="absolute -bottom-10 -left-10 w-48 h-48 bg-surface-container-high p-8 rounded-xl hidden md:flex flex-col justify-end border border-outline-variant/10">
+<span class="text-4xl font-headline font-bold text-tertiary">1924</span>
+<span class="text-[10px] uppercase tracking-widest text-on-surface-variant">Established</span>
+</div>
+</div>
+</div>
+</section>
+<!-- Destinations Grid -->
+<section class="py-32 px-12 bg-surface">
+<div class="max-w-screen-2xl mx-auto">
+<div class="flex flex-col md:flex-row justify-between items-end mb-20 gap-8">
+<div>
+<span class="font-label text-tertiary uppercase tracking-[0.5em] text-xs block mb-4">Curated Experiences</span>
+<h2 class="font-headline text-4xl md:text-5xl text-on-surface">The Amaplex Suite</h2>
+</div>
+<p class="max-w-md text-on-surface-variant font-light text-right">
+                    Discover our collection of world-class amenities designed to elevate your stay beyond the ordinary.
+                </p>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+<!-- Luxury Suites -->
+<div class="group relative aspect-[3/4] overflow-hidden rounded-xl bg-surface-container-high transition-all duration-500">
+<img alt="Luxury Suite" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" data-alt="A minimalist luxury bedroom with a king bed, navy velvet headboard, and floor-to-ceiling windows overlooking a city skyline at dusk." src="https://lh3.googleusercontent.com/aida-public/AB6AXuC3z0JICcW28J6we_YoiVwtR-_j9jr1cH3qncYJ2XmYsG4Lg-fTs4H5ffq-169mbrI96Y1fH_VSoFxA3C2StMpfXUuXnuR1Ge-01SDPxMVWRaUlz-lWTS92a79Hxn3DjeLoVttJ6d3J9SZjJLzTxLzTVfHVk1T2RaNUTxf9Z_7YJJ2pF6FnaFJ0nHWnUUPhfTPikwUwJ9m-V8j6UGxBQTlrQ5kuFDkhKY483vejIx2qbjiPDjtNJbmygMbRpIJjrXzurJs9r5ho7wEe"/>
+<div class="absolute inset-0 bg-gradient-to-t from-black/90 via-black/20 to-transparent flex flex-col justify-end p-10 opacity-90 group-hover:opacity-100 transition-opacity">
+<h3 class="font-headline text-3xl text-on-surface mb-2">Luxury Suites</h3>
+<p class="text-on-surface-variant text-sm mb-6 max-h-0 group-hover:max-h-20 transition-all duration-500 overflow-hidden font-light">
+                            Immersive obsidian interiors with panoramic views of the velvet night sky.
+                        </p>
+<button class="w-fit text-tertiary border-b border-tertiary/30 pb-1 text-xs uppercase tracking-widest font-bold hover:border-tertiary transition-all">
+                            Explore Rooms
+                        </button>
+</div>
+</div>
+<!-- Fine Dining -->
+<div class="group relative aspect-[3/4] overflow-hidden rounded-xl bg-surface-container-high transition-all duration-500">
+<img alt="Fine Dining" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" data-alt="A dark, moody restaurant interior with golden pendant lights illuminating a circular table set with crystal glassware and silver." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBEehZyFfEIAXs5tCLJO7AY_hzfnw57Fnuk4xj7KBZpbsJwuNvfJzn-UhNpP0LLBsbjRLoXilR9j6t8nyJwyVdMhCXQuZEPd_Ma6xD7lKa9DR7pcCwX-wcO3KoylPbtiAyUIvdVDH2R_nnSfQcHqsinmlim63Oy8QSNpf12RKnfExBP73-YD6Mh5DQgpUUCqh0ME9D_NjkbckUJLlVim_xROSOfETLWQlQWSEjibO7o2tgtQfh04rp7fTuMh5Adp22HwAp1jnBp9BW3"/>
+<div class="absolute inset-0 bg-gradient-to-t from-black/90 via-black/20 to-transparent flex flex-col justify-end p-10 opacity-90 group-hover:opacity-100 transition-opacity">
+<h3 class="font-headline text-3xl text-on-surface mb-2">Fine Dining</h3>
+<p class="text-on-surface-variant text-sm mb-6 max-h-0 group-hover:max-h-20 transition-all duration-500 overflow-hidden font-light">
+                            Michelin-starred cuisine served in an atmosphere of whispered conversations and candlelight.
+                        </p>
+<button class="w-fit text-tertiary border-b border-tertiary/30 pb-1 text-xs uppercase tracking-widest font-bold hover:border-tertiary transition-all">
+                            View Menu
+                        </button>
+</div>
+</div>
+<!-- Spa & Wellness -->
+<div class="group relative aspect-[3/4] overflow-hidden rounded-xl bg-surface-container-high transition-all duration-500">
+<img alt="Spa &amp; Wellness" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" data-alt="A serene indoor pool area with dark stone walls, steam rising from the water, and soft recessed lighting." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAxtF8B3iWVveClWGmzYnHtjw5_MHg35ndr4ZRZm4DGYF3hWYo_mzpLm6JB_uLep7ALyZ1pCF0LkDXnQxtlt4scHys-cYwVogM9rTuYLCbQmINvXfyzhC1ZG9PMRGKkHuUM0rEDT_k0NSZdnjiresP1pTruF9KDvzTN2D6parbgvkdnwFQ3Y8KstOwipOCA1p9ukvYMEFGEMkykhK29BBVCPZ_P8wY4vcuTIh20tBNceLatSORpsBGHqiiFALXXccBewFaNvPd7NYJh"/>
+<div class="absolute inset-0 bg-gradient-to-t from-black/90 via-black/20 to-transparent flex flex-col justify-end p-10 opacity-90 group-hover:opacity-100 transition-opacity">
+<h3 class="font-headline text-3xl text-on-surface mb-2">Spa &amp; Wellness</h3>
+<p class="text-on-surface-variant text-sm mb-6 max-h-0 group-hover:max-h-20 transition-all duration-500 overflow-hidden font-light">
+                            Thermal baths and holistic rituals to restore your spirit in complete seclusion.
+                        </p>
+<button class="w-fit text-tertiary border-b border-tertiary/30 pb-1 text-xs uppercase tracking-widest font-bold hover:border-tertiary transition-all">
+                            Book Ritual
+                        </button>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Quote/Signature Section -->
+<section class="py-40 px-12 bg-surface-container-low text-center">
+<div class="max-w-4xl mx-auto">
+<span class="material-symbols-outlined text-6xl text-tertiary/20 mb-8" data-icon="format_quote">format_quote</span>
+<p class="font-headline text-3xl md:text-5xl italic text-primary leading-tight mb-12">
+                "Luxury is not about abundance. It is about the presence of peace and the absence of the unnecessary."
+            </p>
+<span class="block font-label text-on-surface tracking-[0.3em] text-sm uppercase">— Julian Vane, Amaplex Architect</span>
+</div>
+</section>
+<!-- Footer -->
+<footer class="w-full pt-20 pb-10 px-12 bg-neutral-950 dark:bg-black bg-surface-container-lowest border-t border-neutral-800/30">
+<div class="grid grid-cols-1 md:grid-cols-3 gap-12 items-end w-full max-w-screen-2xl mx-auto">
+<div class="flex flex-col gap-6">
+<div class="text-lg font-headline text-amber-500">AMAPLEX</div>
+<p class="font-body text-xs text-neutral-500 max-w-xs leading-relaxed uppercase tracking-widest">
+                    A destination for those who appreciate the finer details of life. Experience the sovereign standard of luxury.
+                </p>
+</div>
+<div class="flex flex-wrap gap-8 justify-center md:justify-start">
+<a class="font-manrope text-xs tracking-widest uppercase text-neutral-500 hover:text-amber-200 transition-all underline-offset-4 hover:underline" href="#">Contact</a>
+<a class="font-manrope text-xs tracking-widest uppercase text-neutral-500 hover:text-amber-200 transition-all underline-offset-4 hover:underline" href="#">Instagram</a>
+<a class="font-manrope text-xs tracking-widest uppercase text-neutral-500 hover:text-amber-200 transition-all underline-offset-4 hover:underline" href="#">LinkedIn</a>
+<a class="font-manrope text-xs tracking-widest uppercase text-neutral-500 hover:text-amber-200 transition-all underline-offset-4 hover:underline" href="#">Newsletter</a>
+</div>
+<div class="text-right flex flex-col items-end gap-4">
+<p class="font-manrope text-xs tracking-widest uppercase text-neutral-500">© 2024 Amaplex Luxury Hotels. All Rights Reserved.</p>
+<div class="flex gap-4">
+<span class="material-symbols-outlined text-neutral-500 hover:text-amber-400 cursor-pointer" data-icon="travel_explore">travel_explore</span>
+<span class="material-symbols-outlined text-neutral-500 hover:text-amber-400 cursor-pointer" data-icon="language">language</span>
+</div>
+</div>
+</div>
+</footer>
+</body></html>

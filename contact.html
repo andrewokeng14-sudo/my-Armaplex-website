@@ -1,0 +1,265 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif:wght@400;700&amp;family=Manrope:wght@300;400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "on-tertiary-fixed-variant": "#454747",
+              "surface-dim": "#d9dadb",
+              "primary-fixed": "#d8e2ff",
+              "background": "#f8f9fa",
+              "surface-bright": "#f8f9fa",
+              "tertiary": "#010202",
+              "secondary-fixed": "#ffdea5",
+              "surface": "#f8f9fa",
+              "error-container": "#ffdad6",
+              "on-tertiary": "#ffffff",
+              "primary-fixed-dim": "#b1c6f9",
+              "surface-variant": "#e1e3e4",
+              "error": "#ba1a1a",
+              "surface-container-high": "#e7e8e9",
+              "surface-container": "#edeeef",
+              "on-surface": "#191c1d",
+              "surface-container-low": "#f3f4f5",
+              "surface-tint": "#495e8a",
+              "on-secondary": "#ffffff",
+              "on-primary-container": "#7084b3",
+              "inverse-surface": "#2e3132",
+              "outline": "#75777f",
+              "on-error": "#ffffff",
+              "secondary-container": "#fed488",
+              "secondary-fixed-dim": "#e9c176",
+              "tertiary-fixed": "#e2e2e2",
+              "primary": "#00020a",
+              "on-secondary-fixed": "#261900",
+              "secondary": "#775a19",
+              "inverse-primary": "#b1c6f9",
+              "on-secondary-container": "#785a1a",
+              "tertiary-fixed-dim": "#c6c6c6",
+              "on-error-container": "#93000a",
+              "outline-variant": "#c5c6d0",
+              "on-primary-fixed-variant": "#314671",
+              "inverse-on-surface": "#f0f1f2",
+              "primary-container": "#001b44",
+              "on-surface-variant": "#44474f",
+              "on-secondary-fixed-variant": "#5d4201",
+              "on-primary-fixed": "#001a42",
+              "on-tertiary-fixed": "#1a1c1c",
+              "on-background": "#191c1d",
+              "surface-container-lowest": "#ffffff",
+              "on-tertiary-container": "#848585",
+              "tertiary-container": "#1b1d1d",
+              "on-primary": "#ffffff",
+              "surface-container-highest": "#e1e3e4"
+            },
+            fontFamily: {
+              "headline": ["Noto Serif"],
+              "body": ["Manrope"],
+              "label": ["Manrope"]
+            },
+            borderRadius: {"DEFAULT": "0.125rem", "lg": "0.25rem", "xl": "0.5rem", "full": "0.75rem"},
+          },
+        },
+      }
+    </script>
+<style>
+      .material-symbols-outlined {
+        font-variation-settings: 'FILL' 0, 'wght' 300, 'GRAD' 0, 'opsz' 24;
+      }
+      .font-noto-serif { font-family: 'Noto Serif', serif; }
+      .font-manrope { font-family: 'Manrope', sans-serif; }
+    </style>
+</head>
+<body class="bg-background text-on-background font-body">
+<!-- TopNavBar -->
+<nav class="fixed top-0 w-full z-50 bg-surface/80 dark:bg-neutral-900/80 backdrop-blur-xl shadow-2xl shadow-black/20" style="background-color: black;">
+<div class="flex justify-between items-center px-12 py-6 w-full max-w-screen-2xl mx-auto" bg-dark-light>
+<div class="text-2xl font-bold tracking-tighter text-on-surface dark:text-neutral-100 font-headline" style="color: goldenrod;">AMAPLEX</div>
+<div class="hidden md:flex items-center gap-12">
+    <a class="font-headline tracking-tight uppercase text-sm text-neutral-400 dark:text-neutral-500 hover:text-amber-300 transition-all duration-300" href="index.html">Home</a>
+<a class="font-headline tracking-tight uppercase text-sm text-neutral-400 dark:text-neutral-500 hover:text-amber-300 transition-all duration-300" href="service.html">Services</a>
+<a class="font-headline tracking-tight uppercase text-sm text-neutral-400 dark:text-neutral-500 hover:text-amber-300 transition-all duration-300" href="contact.html">Contact</a>
+<a class="font-headline tracking-tight uppercase text-sm text-neutral-400 dark:text-neutral-500 hover:text-amber-300 transition-all duration-300" href="online form.html">Online Form</a>
+</div>
+<a href="online form.html">
+    <button class="bg-tertiary text-on-tertiary px-8 py-3 rounded-md font-headline text-xs tracking-widest uppercase scale-95 active:scale-90 duration-200 transition-all" style="background-color: goldenrod;">
+        Book Now
+    </button>
+</a>
+>
+</div>
+</nav>
+<main class="pt-24">
+<!-- Hero Section -->
+<section class="relative h-[614px] flex items-center overflow-hidden">
+<div class="absolute inset-0 z-0">
+<img alt="Luxury Hotel Lobby" class="w-full h-full object-cover" data-alt="Stunning luxury hotel lobby with high ceilings, marble floors, warm golden lighting, and sophisticated contemporary furniture in an elegant architectural setting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCYaxjQla3UK96MKdDikKeHPoZyIV41AOgN3uJf3IXIb8t7ipbOB6kE3JlecwR6mCMphilY9jPSwU15troUWGczcXjj7H5xjkodzRLRVy5C9yxv8QEwjTa0948w0Djm5Rvsrl9cJIcDw85RVlx_dvr1Yzd31PlzHM4dBl3Us7CB36Li81VX-lyfIYyUNBErv6CRYEqQ7Mai26alrKVQhOrlCoHXOXi5lzTEIjkFHIr54hkMOB3ImxbI1_GcSytEpZCOWNhMAh32bJY"/>
+<div class="absolute inset-0 bg-primary/40 backdrop-brightness-75"></div>
+</div>
+<div class="relative z-10 max-w-7xl mx-auto px-8 w-full">
+<span class="text-secondary font-label tracking-[0.3em] uppercase text-sm mb-4 block">Connect With Us</span>
+<h1 class="text-white font-headline text-5xl md:text-7xl font-bold tracking-tighter leading-tight max-w-2xl">
+                    Your Journey Begins with a Conversation.
+                </h1>
+</div>
+</section>
+<!-- Contact Content Section -->
+<section class="max-w-7xl mx-auto px-8 py-24 md:py-32">
+<div class="grid grid-cols-1 lg:grid-cols-2 gap-20 lg:gap-32 items-start">
+<!-- Contact Form Column -->
+<div class="space-y-12">
+<div class="space-y-4">
+<h2 class="font-headline text-4xl text-primary font-bold tracking-tight">Send an Inquiry</h2>
+<p class="text-on-surface-variant max-w-md font-body text-lg leading-relaxed">Our concierge team is available 24/7 to assist with your specific needs and reservations.</p>
+</div>
+<form class="space-y-8">
+<div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+<div class="relative border-b border-outline-variant focus-within:border-secondary transition-colors duration-500">
+<label class="block text-[10px] uppercase tracking-widest text-on-surface-variant font-bold mb-1">Full Name</label>
+<input class="w-full bg-transparent border-none p-0 pb-3 focus:ring-0 text-primary placeholder:text-surface-variant font-medium" placeholder="John Doe" type="text"/>
+</div>
+<div class="relative border-b border-outline-variant focus-within:border-secondary transition-colors duration-500">
+<label class="block text-[10px] uppercase tracking-widest text-on-surface-variant font-bold mb-1">Email Address</label>
+<input class="w-full bg-transparent border-none p-0 pb-3 focus:ring-0 text-primary placeholder:text-surface-variant font-medium" placeholder="john@example.com" type="email"/>
+</div>
+</div>
+<div class="relative border-b border-outline-variant focus-within:border-secondary transition-colors duration-500">
+<label class="block text-[10px] uppercase tracking-widest text-on-surface-variant font-bold mb-1">Subject</label>
+<input class="w-full bg-transparent border-none p-0 pb-3 focus:ring-0 text-primary placeholder:text-surface-variant font-medium" placeholder="Reservation, Special Request, Feedback" type="text"/>
+</div>
+<div class="relative border-b border-outline-variant focus-within:border-secondary transition-colors duration-500">
+<label class="block text-[10px] uppercase tracking-widest text-on-surface-variant font-bold mb-1">Your Message</label>
+<textarea class="w-full bg-transparent border-none p-0 pb-3 focus:ring-0 text-primary placeholder:text-surface-variant font-medium resize-none" placeholder="How can we make your stay exceptional?" rows="4"></textarea>
+</div>
+<button class="w-full md:w-auto px-12 py-4 bg-primary text-on-primary font-label font-bold tracking-widest uppercase text-xs hover:bg-primary-container transition-all duration-500 rounded-DEFAULT" type="submit">
+                            Send Message
+                        </button>
+</form>
+</div>
+<!-- Contact Info & Map Column -->
+<div class="space-y-16">
+<div class="grid grid-cols-1 sm:grid-cols-2 gap-12">
+<div class="space-y-4">
+<span class="material-symbols-outlined text-secondary text-3xl">location_on</span>
+<h3 class="font-headline text-xl text-primary font-bold">Location</h3>
+<p class="text-on-surface-variant font-body leading-relaxed">
+                                742 Prestige Avenue<br/>
+                                Manhattan, NY 10019<br/>
+                                United States
+                            </p>
+</div>
+<div class="space-y-4">
+<span class="material-symbols-outlined text-secondary text-3xl">call</span>
+<h3 class="font-headline text-xl text-primary font-bold">Reservations</h3>
+<p class="text-on-surface-variant font-body leading-relaxed">
+                                +1 (212) 555-0198<br/>
+                                +1 (212) 555-0199
+                            </p>
+</div>
+<div class="space-y-4">
+<span class="material-symbols-outlined text-secondary text-3xl">mail</span>
+<h3 class="font-headline text-xl text-primary font-bold">Email</h3>
+<p class="text-on-surface-variant font-body leading-relaxed">
+                                concierge@amaplex.com<br/>
+                                events@amaplex.com
+                            </p>
+</div>
+<div class="space-y-4">
+<span class="material-symbols-outlined text-secondary text-3xl">schedule</span>
+<h3 class="font-headline text-xl text-primary font-bold">Reception</h3>
+<p class="text-on-surface-variant font-body leading-relaxed">
+                                Open 24 Hours<br/>
+                                7 Days a Week
+                            </p>
+</div>
+</div>
+<div class="relative w-full aspect-video rounded-lg overflow-hidden bg-surface-container-low shadow-[0_20px_40px_rgba(25,28,29,0.05)]">
+<div class="absolute inset-0 flex items-center justify-center">
+<div class="text-center p-8">
+<span class="material-symbols-outlined text-outline-variant text-5xl mb-4">map</span>
+<p class="text-outline font-label uppercase tracking-widest text-[10px]">Interactive Map Loading</p>
+</div>
+</div>
+<!-- Placeholder for Map -->
+<div class="w-full h-full bg-[url('https://images.unsplash.com/photo-1524661135-423995f22d0b?auto=format&amp;fit=crop&amp;q=80&amp;w=1200')] bg-cover opacity-30 grayscale" data-alt="Stylized grayscale aerial map view of Manhattan New York streets around Central Park area" data-location="Manhattan, New York" style=""></div>
+</div>
+</div>
+</div>
+</section>
+<!-- FAQ Section -->
+<section class="bg-surface-container-low py-24 md:py-32">
+<div class="max-w-7xl mx-auto px-8">
+<div class="text-center mb-20">
+<span class="text-secondary font-label tracking-[0.3em] uppercase text-sm mb-4 block">Information</span>
+<h2 class="font-headline text-4xl md:text-5xl text-primary font-bold tracking-tight">Frequently Asked Questions</h2>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-8 lg:gap-12">
+<div class="bg-surface-container-lowest p-10 rounded-lg hover:shadow-[0_20px_40px_rgba(25,28,29,0.05)] transition-all duration-500">
+<h4 class="font-headline text-xl text-primary font-bold mb-4">What are the check-in and check-out times?</h4>
+<p class="text-on-surface-variant font-body leading-relaxed">Check-in begins at 3:00 PM and check-out is at 11:00 AM. Early check-in or late check-out can be requested and is subject to availability.</p>
+</div>
+<div class="bg-surface-container-lowest p-10 rounded-lg hover:shadow-[0_20px_40px_rgba(25,28,29,0.05)] transition-all duration-500">
+<h4 class="font-headline text-xl text-primary font-bold mb-4">Does the hotel offer airport transfers?</h4>
+<p class="text-on-surface-variant font-body leading-relaxed">Yes, we provide luxury private chauffeur services from all major NYC airports. Please contact our concierge at least 24 hours in advance.</p>
+</div>
+<div class="bg-surface-container-lowest p-10 rounded-lg hover:shadow-[0_20px_40px_rgba(25,28,29,0.05)] transition-all duration-500">
+<h4 class="font-headline text-xl text-primary font-bold mb-4">Are pets allowed at Amaplex?</h4>
+<p class="text-on-surface-variant font-body leading-relaxed">We welcome small pets with our signature "Paws &amp; Prestige" program. A one-time deep cleaning fee and daily pet rate apply.</p>
+</div>
+<div class="bg-surface-container-lowest p-10 rounded-lg hover:shadow-[0_20px_40px_rgba(25,28,29,0.05)] transition-all duration-500">
+<h4 class="font-headline text-xl text-primary font-bold mb-4">Is there valet parking available?</h4>
+<p class="text-on-surface-variant font-body leading-relaxed">Ample secure valet parking is available for all guests. The entrance is located on 57th Street for discrete arrivals.</p>
+</div>
+</div>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="w-full border-t border-black/5 dark:border-white/5 bg-[#f3f4f5] dark:bg-[#00020a]">
+<div class="grid grid-cols-1 md:grid-cols-4 gap-12 px-12 py-20 max-w-7xl mx-auto">
+<div class="col-span-1 md:col-span-1">
+<span class="font-noto-serif text-xl mb-4 block text-[#00020a] dark:text-white font-bold">Amaplex</span>
+<p class="text-gray-600 dark:text-gray-400 font-manrope text-sm leading-relaxed">Redefining modern luxury through timeless hospitality and curated experiences.</p>
+</div>
+<div>
+<h5 class="text-[#00020a] dark:text-white font-bold text-xs uppercase tracking-widest mb-6">Explore</h5>
+<ul class="space-y-4">
+<li><a class="text-gray-600 dark:text-gray-400 uppercase tracking-widest text-[10px] hover:text-[#775a19] transition-colors duration-300" href="#">Suites</a></li>
+<li><a class="text-gray-600 dark:text-gray-400 uppercase tracking-widest text-[10px] hover:text-[#775a19] transition-colors duration-300" href="#">Dining</a></li>
+<li><a class="text-gray-600 dark:text-gray-400 uppercase tracking-widest text-[10px] hover:text-[#775a19] transition-colors duration-300" href="#">Spa</a></li>
+</ul>
+</div>
+<div>
+<h5 class="text-[#00020a] dark:text-white font-bold text-xs uppercase tracking-widest mb-6">Company</h5>
+<ul class="space-y-4">
+<li><a class="text-gray-600 dark:text-gray-400 uppercase tracking-widest text-[10px] hover:text-[#775a19] transition-colors duration-300" href="#">Privacy Policy</a></li>
+<li><a class="text-gray-600 dark:text-gray-400 uppercase tracking-widest text-[10px] hover:text-[#775a19] transition-colors duration-300" href="#">Terms of Service</a></li>
+<li><a class="text-gray-600 dark:text-gray-400 uppercase tracking-widest text-[10px] hover:text-[#775a19] transition-colors duration-300" href="#">Careers</a></li>
+</ul>
+</div>
+<div>
+<h5 class="text-[#00020a] dark:text-white font-bold text-xs uppercase tracking-widest mb-6">Newsletter</h5>
+<div class="flex border-b border-black/10 dark:border-white/10 pb-2">
+<input class="bg-transparent border-none text-[10px] tracking-widest p-0 focus:ring-0 w-full placeholder:text-gray-400" placeholder="YOUR EMAIL" type="email"/>
+<button class="text-[#775a19]"><span class="material-symbols-outlined">arrow_forward</span></button>
+</div>
+</div>
+</div>
+<div class="max-w-7xl mx-auto px-12 py-8 border-t border-black/5 dark:border-white/5 flex flex-col md:flex-row justify-between items-center gap-4">
+<span class="font-manrope text-sm tracking-wide text-gray-500">© 2024 Amaplex Luxury Hotels. All rights reserved.</span>
+<div class="flex space-x-6">
+<a class="text-gray-400 hover:text-[#775a19] transition-colors" href="#"><span class="material-symbols-outlined text-sm">language</span></a>
+<a class="text-gray-400 hover:text-[#775a19] transition-colors" href="#"><span class="material-symbols-outlined text-sm">share</span></a>
+</div>
+</div>
+</footer>
+</body></html>
