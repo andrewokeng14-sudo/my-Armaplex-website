@@ -169,93 +169,120 @@
 <div class="mr-auto hidden md:block">
 <p class="text-xs text-on-surface-variant" style="font-size: 16px;">Best rate guarantee for direct bookings.</p>
 </div>
-          <div class="container mt-5">
-        <div class="row justify-content-center">
-            
-            <!-- Online Form -->
-            <div class="col-md-8 form-container bg-green-200">
-                <h2 class="section-header">Customer Personal Information</h2>
-                <form action="#" method="post" class="row g-3">
-                    <div class="col-md-6">
-                        <label class="form-label">First Name</label>
-                        <input type="text" class="form-control" name="fname" required>
-                    </div>
-                    <div class="col-md-6">
-                        <label class="form-label">Second Name</label>
-                        <input type="text" class="form-control" name="sname" required>
-                    </div>
-                    <div class="col-12">
-                        <label class="form-label">Place of Residence</label>
-                        <input type="text" class="form-control" name="residence">
-                    </div>
-                    <div class="col-md-6">
-                        <label class="form-label">Contact Number</label>
-                        <input type="tel" class="form-control" name="contact">
-                    </div>
-                    <div class="col-md-6">
-                        <label class="form-label d-block">Gender</label>
-                        <div class="form-check form-check-inline">
-                            <input class="form-check-input" type="radio" name="gender" value="male" checked>
-                            <label class="form-check-label">Male</label>
-                        </div>
-                        <div class="form-check form-check-inline">
-                            <input class="form-check-input" type="radio" name="gender" value="female">
-                            <label class="form-check-label">Female</label>
-                        </div>
-                    </div>
-                    <div class="col-12 text-center mt-4" px-5>
-    <div class="col-12 d-flex justify-content-between mt-4 px-5">
-    <!-- Rounded Reset Button (Orange) -->
-    <button type="reset" class="btn btn-warning rounded-pill px-4" style="background-color: goldenrod; border: 2px solid #ccc;">
-        Clear Form
-    </button>
-    
-    <!-- Rounded Submit Button (Blue) -->
-    <button type="submit" class="btn btn-primary rounded-pill px-5" style="background-color: blue; border: 2px solid #ccc;">
-        Submit
-    </button>
-</div>
+         <div class="container py-5">
 
-</div>
+  <div class="row justify-content-center g-4">
 
-                </form>
+    <!-- ================= CUSTOMER FORM ================= -->
+    <div class="col-lg-8">
+      <div class="card shadow-lg border-0 rounded-4">
+        <div class="card-body p-4">
+
+          <h3 class="text-center mb-4 fw-bold">Customer Personal Information</h3>
+
+          <form class="row g-3">
+
+            <div class="col-md-6">
+              <label class="form-label">First Name</label>
+              <input type="text" class="form-control rounded-3" name="fname" required>
             </div>
 
-            <!-- Booking Form Section -->
-            <div class="col-md-8 form-container bg-green-200 mt-5">
-                <h2 class="section-header text-primary">Booking Form</h2>
-                <form action="#" method="post" class="row g-3">
-                    <div class="col-md-12">
-                        <label class="form-label">Full Name</label>
-                        <input type="text" class="form-control" name="booking_name">
-                    </div>
-                    <div class="col-md-6">
-                        <label class="form-label">Nationality</label>
-                        <input type="text" class="form-control" name="nationality">
-                    </div>
-                    <div class="col-md-6">
-                        <label class="form-label">Identity Image</label>
-                        <input type="file" class="form-control">
-                    </div>
-                    <div class="col-md-6">
-                        <label class="form-label">Service name</label>
-                        <select class="form-control" name="service_name">
-                            <option value="standard">Room</option>
-                            <option value="premium">Meals</option>
-                            <option value="deluxe">Drinks</option>
-                            <option value="suite">Sauna</option>
-                            <option value="suite">Gym</option>
-                            <option value="suite">Packing yard</option>
-                        </select>
-                    </div>
-                    <div class="col-12 text-center mt-4">
-                        <button type="submit" class="btn btn-primary w-100 py-2" style="background-color: goldenrod; shape: rounded-pill; corner-end-end-shape: inherit;">Confirm Booking</button>
-                    </div>
-                </form>
+            <div class="col-md-6">
+              <label class="form-label">Second Name</label>
+              <input type="text" class="form-control rounded-3" name="sname" required>
             </div>
+
+            <div class="col-12">
+              <label class="form-label">Place of Residence</label>
+              <input type="text" class="form-control rounded-3" name="residence">
+            </div>
+
+            <div class="col-md-6">
+              <label class="form-label">Contact Number</label>
+              <input type="tel" class="form-control rounded-3" name="contact">
+            </div>
+
+            <div class="col-md-6">
+              <label class="form-label d-block">Gender</label>
+
+              <div class="form-check form-check-inline">
+                <input class="form-check-input" type="radio" name="gender" value="male" checked>
+                <label class="form-check-label">Male</label>
+              </div>
+
+              <div class="form-check form-check-inline">
+                <input class="form-check-input" type="radio" name="gender" value="female">
+                <label class="form-check-label">Female</label>
+              </div>
+            </div>
+
+            <div class="col-12 d-flex justify-content-between mt-3">
+
+              <button type="reset" class="btn btn-outline-secondary px-4 rounded-pill">
+                Clear
+              </button>
+
+              <button type="submit" class="btn btn-primary px-5 rounded-pill">
+                Submit
+              </button>
+
+            </div>
+
+          </form>
+        </div>
+      </div>
+    </div>
+
+    <!-- ================= BOOKING FORM ================= -->
+    <div class="col-lg-8">
+      <div class="card shadow-lg border-0 rounded-4">
+        <div class="card-body p-4">
+
+          <h3 class="text-center mb-4 fw-bold text-primary">Booking Form</h3>
+
+          <form class="row g-3">
+
+            <div class="col-12">
+              <label class="form-label">Full Name</label>
+              <input type="text" class="form-control rounded-3" name="booking_name">
+            </div>
+
+            <div class="col-md-6">
+              <label class="form-label">Nationality</label>
+              <input type="text" class="form-control rounded-3" name="nationality">
+            </div>
+
+            <div class="col-md-6">
+              <label class="form-label">Identity Image</label>
+              <input type="file" class="form-control rounded-3">
+            </div>
+
+            <div class="col-12">
+              <label class="form-label">Service</label>
+              <select class="form-select rounded-3" name="service_name">
+                <option>Room</option>
+                <option>Meals</option>
+                <option>Drinks</option>
+                <option>Sauna</option>
+                <option>Gym</option>
+                <option>Parking Yard</option>
+              </select>
+            </div>
+
+            <div class="col-12 mt-3">
+              <button type="submit" class="btn btn-success w-100 py-2 rounded-pill fw-semibold">
+                Confirm Booking
+              </button>
+            </div>
+
+          </form>
 
         </div>
+      </div>
     </div>
+
+  </div>
+</div>
 
     <!-- Bootstrap JS -->
     <script src="https://jsdelivr.net"></script>
